@@ -284,5 +284,5 @@ export const en = {
   "footer.privacy": "Corporate Privacy Policy",
   "footer.terms": "Terms of Service",
   "image.ai_disclaimer": "AI-generated illustrative image",
-  "footer.ai_disclaimer": "All website images are AI-generated illustrative visuals for commercial representation."
+  "footer.ai_disclaimer": "All website images are AI-generated illustrative visuals for commercial representation. Any resemblance to real persons or specific facilities is purely coincidental. All company logos and trademarks remain the exclusive property of Jalo Group."
 };
