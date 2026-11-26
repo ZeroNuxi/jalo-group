@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    JALO GROUP - English (EN) Translation Dictionary
    Primary Default Language
    ========================================================================== */
@@ -282,5 +282,7 @@ export const en = {
   "footer.certifications_dir": "Standards & Compliance",
   "footer.rights": "All Rights Reserved. Licensed for Oil & Gas Services in Libya.",
   "footer.privacy": "Corporate Privacy Policy",
-  "footer.terms": "Terms of Service"
+  "footer.terms": "Terms of Service",
+  "image.ai_disclaimer": "AI-generated illustrative image",
+  "footer.ai_disclaimer": "All website images are AI-generated illustrative visuals for commercial representation."
 };

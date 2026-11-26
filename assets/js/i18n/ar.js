@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    JALO GROUP - Arabic (AR) Translation Dictionary
    High-Caliber Libyan Oil & Gas Enterprise Terminology
    Strict Zero-Emojis Policy
@@ -283,5 +283,7 @@ export const ar = {
   "footer.certifications_dir": "المعايير والامتثال",
   "footer.rights": "جميع الحقوق محفوظة. مرخص لتقديم خدمات النفط والغاز في ليبيا.",
   "footer.privacy": "سياسة الخصوصية",
-  "footer.terms": "الشروط والأحكام"
+  "footer.terms": "الشروط والأحكام",
+  "image.ai_disclaimer": "صورة توضيحية مُنشأة بالذكاء الاصطناعي",
+  "footer.ai_disclaimer": "جميع الصور على الموقع هي صور توضيحية مُنشأة بالذكاء الاصطناعي لأغراض العرض التجاري."
 };
